@@ -9,6 +9,7 @@ Gridgan is made by Shawn Yoon ("we", "us").
 ## What stays on your iPhone
 
 - The charts you make, your tracker progress and your settings are stored only on your iPhone, inside the app's own storage. Your normal device backups (iCloud or a computer, under your control) include them.
+- Your charts stay on your iPhone until you delete them. Deleting a chart removes it, and deleting Gridgan removes all of them; copies in your device backups follow your backup settings. We hold no data about you, so there is nothing for us to delete or for you to request.
 - When you turn a photo into a chart, the photo is read on your iPhone to build the chart. Gridgan does not keep a copy of the photo and never uploads it.
 
 ## What we never do
